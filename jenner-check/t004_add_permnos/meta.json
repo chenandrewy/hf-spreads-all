@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_add_permnos",
+  "source_file": "add_permnos.sas",
+  "source_blob_sha": "59f38c15733b02f72cc18791bf4a15f66dd49c11",
+  "source_commit": "2aee5c41f23bd208285fac5e603d0420f16b444f",
+  "notes": "Adapts the first permno-linking pass (hf0 -> hf1): ISSM symbol splitting into sym_root/sym_suffix, appending ISSM+IID into hf0, and the ticker+shrcls+date-range PROC SQL left join against msenames. Replaced the two CSV imports (issm_monthly.csv, wrds_iid_monthly.csv) with small inline datasets shaped like combine_and_average.sas's and iid_to_monthly.sas's own monthly exports, and crsp.msenames with 4 mock security-name records. Deliberately stops before the script's second pass (the WRDS %TCLINK-based hf2 step, `%include macro_tclink.sas`) -- that step trips a genuine Jenner PROC SQL empty-relation type-inference bug (see set/ regression test filed from this run) and is not included here. The symbol-splitting logic and the ticker+shrcls join are unmodified."
+}

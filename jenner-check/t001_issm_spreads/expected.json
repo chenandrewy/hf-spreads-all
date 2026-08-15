@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-15T05:40:25Z",
+  "_captured_run_id": "r_8624a688f602481cbb0eda0062155e9b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SQL",
+    "NOTE: Table EffectiveSpreads created.",
+    "NOTE: PROC PRINT completed: 2 observations printed, 10 variables",
+    "NOTE: Wrote spread_issm_out (2 rows, 10 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

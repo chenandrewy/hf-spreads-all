@@ -1,0 +1,8 @@
+
+  Obs  symbol   yearm  espread_pct_Mean  espread_pct_month_end  espread_n  source  sym_root  sym_suffix
+-----  ------  ------  ----------------  ---------------------  ---------  ------  --------  ----------
+    1  AAA     202001      0.1866666667                   0.17          3  mtaq
+    2  BBB     202001      0.3833333333                    0.4          3  mtaq
+    3  CCC     202001              0.12                   0.13          3  dtaq    CCC
+    4  DDD     202001      0.2733333333                   0.29          3  dtaq    DDD
+

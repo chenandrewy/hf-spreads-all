@@ -1,0 +1,6 @@
+
+  Obs  symbol       date  sumdollar  sumsize  EffectiveSpread_Dollar_Ave  EffectiveSpread_Percent_Ave  EffectiveSpread_Dollar_DW  EffectiveSpread_Dollar_SW  EffectiveSpread_Percent_DW  EffectiveSpread_Percent_SW
+-----  ------  ---------  ---------  -------  --------------------------  ---------------------------  -------------------------  -------------------------  --------------------------  --------------------------
+    1  BBB     15JAN2020    15062.5      750                       0.045                 0.0022420601               0.0499966805                       0.05                0.0024913018                0.0024914674
+    2  AAA     15JAN2020     7527.5      750                        0.03                 0.0029902914               0.0246602458               0.0246666667                0.0024577674                0.0024584196
+

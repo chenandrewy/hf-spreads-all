@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_issm_spreads",
+  "source_file": "issm_spreads.sas",
+  "source_blob_sha": "d237c26e27d19c15dd6537dff57397219906e410",
+  "source_commit": "2aee5c41f23bd208285fac5e603d0420f16b444f",
+  "notes": "Adapts the ISSM quote/trade cleaning + NBBO construction + Lee-Ready/EMO/CLNV trade-classification + effective-spread aggregation pipeline. Replaced the two `set issm.&exchprefix._qt&yyyy` / `set issm.&exchprefix._tr&yyyy` WRDS-server reads with small inline quote/trade tables (2 symbols, 1 trading day, ~18 rows) shaped like real ISSM records; all filtering, NBBO array logic, and spread-aggregation code is unmodified from the author's script."
+}

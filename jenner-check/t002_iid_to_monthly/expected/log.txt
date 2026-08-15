@@ -1,0 +1,118 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library S_IID was created.
+NOTE: Library S_IID assigned path=/tmp/work/r_e10742249d824a1d9d17660736f0c2e4/work/be89cff3-540b-41c6-8ec9-8b3734ba703d/s_iid.
+NOTE: Library MS_IID was created.
+NOTE: Library MS_IID assigned path=/tmp/work/r_e10742249d824a1d9d17660736f0c2e4/work/be89cff3-540b-41c6-8ec9-8b3734ba703d/ms_iid.
+NOTE: DATA s_iid.wrds_iid_2020
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote s_iid.wrds_iid_2020 (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ms_iid.wrds_iid_2020a
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote ms_iid.wrds_iid_2020a (6 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp0
+
+
+NOTE: Read 6 rows from s_iid.wrds_iid_2020.
+NOTE: Wrote temp0 (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp0
+
+NOTE: Read 6 rows from temp0.
+NOTE: Wrote temp0 (6 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA temp1
+
+
+NOTE: Read 6 rows from temp0.
+NOTE: Wrote temp1 (6 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset temp2 has 2 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA monthly_mtaq
+
+
+NOTE: Read 2 rows from temp2.
+NOTE: Wrote monthly_mtaq (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp0
+
+WARNING: The variable YEAR in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 6 rows from ms_iid.wrds_iid_2020a.
+NOTE: Wrote temp0 (6 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp0
+
+NOTE: Read 6 rows from temp0.
+NOTE: Wrote temp0 (6 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA temp1
+
+
+NOTE: Read 6 rows from temp0.
+NOTE: Wrote temp1 (6 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp1
+
+NOTE: Read 6 rows from temp1.
+NOTE: Wrote temp1 (6 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset temp2 has 2 observations and 8 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA monthly_dtaq
+
+
+NOTE: Read 2 rows from temp2.
+NOTE: Wrote monthly_dtaq (2 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp0
+
+
+NOTE: Read 2 rows from monthly_mtaq.
+NOTE: Read 2 rows from monthly_dtaq.
+NOTE: Wrote temp0 (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp0
+
+NOTE: Read 4 rows from temp0.
+NOTE: Wrote temp0 (4 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA monthly_iid
+
+
+NOTE: Read 4 rows from temp0.
+NOTE: Wrote monthly_iid (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=monthly_iid
+
+NOTE: PROC PRINT completed: 4 observations printed, 8 variables

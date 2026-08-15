@@ -1,0 +1,8 @@
+
+  Obs  sym_root  sym_suffix  espread_pct_mean  espread_n  espread_pct_month_end  symbol   yearm  source  permno
+-----  --------  ----------  ----------------  ---------  ---------------------  ------  ------  ------  ------
+    1  AAA                               0.24          2                      .  AAA     201801           10001
+    2  BBB                               0.25          1                      .  BBB     201801           10002
+    3  CCC                               0.12          3                   0.13  CCC     201801  dtaq     10003
+    4  DDD                               0.27          3                   0.29  DDD     201801  dtaq     10004
+

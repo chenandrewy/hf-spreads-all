@@ -1,0 +1,70 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library CRSP does not exist.
+NOTE: Library CRSP assigned path=/tmp/work/r_2a1451136825485c93c8b4745a9cf291/work/48bf8d19-e5ea-4f9f-93dd-0dc4c88bb8ed/crsp.
+NOTE: DATA crsp.msenames
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote crsp.msenames (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA issm
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote issm (2 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA iid
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote iid (2 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA msenames
+
+
+NOTE: Read 4 rows from crsp.msenames.
+NOTE: Wrote msenames (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp
+
+
+NOTE: Read 2 rows from issm.
+NOTE: Wrote temp (2 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hf0
+
+
+NOTE: Read 2 rows from temp.
+NOTE: Read 2 rows from iid.
+NOTE: Wrote hf0 (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table hf1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA hf1
+
+
+NOTE: Read 4 rows from hf1.
+NOTE: Wrote hf1 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=hf1
+
+NOTE: PROC PRINT completed: 4 observations printed, 9 variables
