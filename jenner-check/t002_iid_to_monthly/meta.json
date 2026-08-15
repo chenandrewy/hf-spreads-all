@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_iid_to_monthly",
+  "source_file": "iid_to_monthly.sas",
+  "source_blob_sha": "937d345807937f5e458e27e4ec3b60c241a2ce05",
+  "source_commit": "2aee5c41f23bd208285fac5e603d0420f16b444f",
+  "notes": "Adapts the WRDS IID MTAQ/DTAQ collapse-to-monthly pipeline (last-obs-of-month screen, PROC MEANS aggregation, MTAQ/DTAQ full join keeping the earlier source per symbol-month). Replaced the two WRDS-server libnames (s_iid, ms_iid) with local libraries holding member datasets named to match the colon-prefix `set s_iid.wrds_iid:` / `set ms_iid.wrds_iid_:` reads; all screening, PROC MEANS, and join logic is unmodified. Note: the captured run reproduces a pre-existing WARNING from the author's own DTAQ KEEP list (line 94 of iid_to_monthly.sas keeps an unreferenced `year` variable) -- pinned as-is in expected.json since it's genuine unmodified author behavior, not a Jenner defect."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-15T05:43:47Z",
+  "_captured_run_id": "r_e10742249d824a1d9d17660736f0c2e4",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: PROC MEANS",
+    "NOTE: DATA monthly_iid",
+    "WARNING: The variable YEAR in the DROP, KEEP, or RENAME list has never been referenced."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["The variable YEAR in the DROP, KEEP, or RENAME list has never been referenced."]}
+}

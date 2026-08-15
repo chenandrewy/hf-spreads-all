@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_combine_and_average",
+  "source_file": "combine_and_average.sas",
+  "source_blob_sha": "2892168da5293cc0303e96cad08dd683712e8091",
+  "source_commit": "2aee5c41f23bd208285fac5e603d0420f16b444f",
+  "notes": "Adapts the auto-discovery + PROC APPEND combine step and the daily-to-monthly PROC SQL aggregation + CSV export. Replaced the WRDS-server output directory (libname many \"~/temp_output/\") with a small local library holding two mock spread_issm_* member datasets (4 symbols, 5 daily rows total) shaped like real issm_spreads.sas output; replaced the two hardcoded ~/temp_output/*.csv export targets with paths under WORK. The PROC CONTENTS auto-discovery macro, the PROC APPEND loop, the monthly SQL aggregation, and both exports are unmodified."
+}

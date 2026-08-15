@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-15T05:44:48Z",
+  "_captured_run_id": "r_d5eb44766cdd4f98a9b5b411778cde05",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SQL",
+    "NOTE: Table monthly created.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 7 variables",
+    "NOTE: Exported 4 rows to"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
